@@ -50,3 +50,13 @@ most important! viewing manuals:
 ```bash
 git help <command>
 ```
+
+moving files:
+```bash
+git mv file_from file_to
+```
+
+removing files:
+```bash
+git rm filename
+```
