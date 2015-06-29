@@ -2,7 +2,6 @@ _[Home](https://github.com/manoevis/git_like_a_pro/wiki) | [Git-logs](https://gi
 
 ***
 
-
 Options for `git log --pretty=format`:
 
 Option | Description of Output
