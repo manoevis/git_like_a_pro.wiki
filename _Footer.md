@@ -1,1 +1,1 @@
-play safe
+play safe when rebasing interactively.
