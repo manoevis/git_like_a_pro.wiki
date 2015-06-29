@@ -2,6 +2,12 @@ _[Home](https://github.com/manoevis/git_like_a_pro/wiki) | Git-logs_
 
 ***
 
+**Resources**
+
+* [pretty=format](https://github.com/manoevis/git_like_a_pro/wiki/pretty-format) options
+
+Basics:
+
 ```bash
 git log --stat
 ```
@@ -14,4 +20,3 @@ git log --pretty=[oneline|short|full|fuller]
 git log --pretty=format:"%h - %an, %ar : %s"
 ```
 
-* [pretty=format](https://github.com/manoevis/git_like_a_pro/wiki/pretty-format) options
