@@ -1,5 +1,8 @@
 _[Home](https://github.com/manoevis/git_like_a_pro/wiki) | [Git-logs](https://github.com/manoevis/git_like_a_pro/wiki/Git-logs) | pretty=format_
 
+***
+
+
 Options for `git log --pretty=format`:
 
 Option | Description of Output
