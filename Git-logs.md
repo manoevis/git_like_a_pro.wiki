@@ -20,3 +20,7 @@ git log --pretty=[oneline|short|full|fuller]
 git log --pretty=format:"%h - %an, %ar : %s"
 ```
 
+ASCII graph:
+```bash
+git log --pretty=format:"%h %ar - %s" --graph
+```
