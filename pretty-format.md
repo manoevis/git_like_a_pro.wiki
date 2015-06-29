@@ -2,6 +2,10 @@ _[Home](https://github.com/manoevis/git_like_a_pro/wiki) | [Git-logs](https://gi
 
 ***
 
+```bash
+git log --pretty=format:"%h - %an, %ar : %s"
+```
+
 Options for `git log --pretty=format`:
 
 Option | Description of Output
