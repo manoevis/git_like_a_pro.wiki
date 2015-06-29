@@ -24,3 +24,8 @@ ASCII graph:
 ```bash
 git log --pretty=format:"%h %ar - %s" --graph
 ```
+
+Limiting Log output:
+```bash
+git log --since=1.month
+```
